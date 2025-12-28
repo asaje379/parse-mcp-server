@@ -1,0 +1,61 @@
+{
+	"name": "@asaje/parse-mcp-server",
+	"version": "1.0.0",
+	"description": "MCP Server for Parse Server and Parse JS SDK - Complete integration for Parse Platform",
+	"type": "module",
+	"main": "dist/index.js",
+	"bin": {
+		"parse-mcp-server": "./dist/index.js"
+	},
+	"files": [
+		"dist",
+		"README.md",
+		"LICENSE"
+	],
+	"scripts": {
+		"build": "tsc",
+		"start": "node dist/index.js",
+		"dev": "tsx src/index.ts",
+		"watch": "tsc --watch",
+		"prepublishOnly": "npm run build"
+	},
+	"keywords": [
+		"mcp",
+		"model-context-protocol",
+		"parse",
+		"parse-server",
+		"parse-sdk",
+		"backend",
+		"baas",
+		"ai",
+		"llm",
+		"claude",
+		"anthropic"
+	],
+	"author": "Salem AFFA",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/asaje379/parse-mcp-server.git"
+	},
+	"bugs": {
+		"url": "https://github.com/asaje379/parse-mcp-server/issues"
+	},
+	"homepage": "https://github.com/asaje379/parse-mcp-server#readme",
+	"publishConfig": {
+		"access": "public"
+	},
+	"dependencies": {
+		"@modelcontextprotocol/sdk": "^1.0.0",
+		"parse": "^5.3.0",
+		"zod": "^3.22.4"
+	},
+	"devDependencies": {
+		"@types/node": "^20.10.0",
+		"tsx": "^4.6.2",
+		"typescript": "^5.3.2"
+	},
+	"engines": {
+		"node": ">=18.0.0"
+	}
+}
